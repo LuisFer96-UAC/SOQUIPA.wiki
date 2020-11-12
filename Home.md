@@ -1,4 +1,5 @@
-# UNIVERSIDAD AUTONOMA DE CAMPECHE INGENIERIA EN SISTEMAS
+# UNIVERSIDAD AUTONOMA DE CAMPECHE  
+## INGENIERIA EN SISTEMAS
 
 Base para un programa que ayuda a organizar diferentes tablas que se pueden modificar para luego imprimir en un formato personalizable
 ***

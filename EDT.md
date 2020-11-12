@@ -1,2 +1,2 @@
 ***
-![](https://drive.google.com/file/d/1UpJ55tn6k8SKQ8XuPZhpkhT1WZUIAGLp/)
+![](https://photos.app.goo.gl/JLnz3rdd1A4s2MC69)

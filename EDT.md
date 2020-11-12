@@ -1,2 +1,2 @@
 ***
-![](https://photos.app.goo.gl/JLnz3rdd1A4s2MC69)
+![](https://github.com/LuisFer96-UAC/SOQUIPA/blob/main/SOQUIPA_EDT.png)
